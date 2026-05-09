@@ -1,0 +1,5 @@
+Ave,Garza
+Mamifero,Nutria
+Arbol,Guadua
+Arbol,Mangle
+Ave,Patos silvestres

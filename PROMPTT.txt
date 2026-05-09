@@ -1,0 +1,27 @@
+Hola, necesito ayuda para terminar un proyecto en Java sobre humedales. La idea es aplicar conceptos de orientación a objetos (como herencia y composición) y manejar la persistencia de datos usando archivos planos de texto (.txt), manteniendo el código bien organizado pero fácil de entender.
+
+Tengo la siguiente estructura de archivos y necesito que el código se adapte a ella:
+
+Especimen.java 
+
+Ave.java, Arbol.java y Mamifero.java
+
+Humedal.java
+ArchivoPlano.java 
+Main.java 
+
+humedal.txt y especies.txt 
+
+Lo que necesito que haga el código:
+
+Sobre los archivos planos: - En humedal.txt necesito tener unos 10 humedales de ejemplo. Cada línea debe tener: ID, nombre, ubicación, área, tipo de agua, biodiversidad, si es área protegida y temperatura promedio.
+
+En especies.txt van a ir las aves, árboles y mamíferos. Necesito que guarden su ID, el ID del humedal al que pertenecen, el tipo (si es ave, árbol o mamífero), nombre común, nombre científico, si está en peligro, y un dato extra dependiendo de qué es (envergadura si es ave, altura si es árbol, peso si es mamífero).
+
+Sobre la persistencia (ArchivoPlano.java):
+
+Solo debe tener las operaciones básicas: un método para guardar los objetos en el .txt y otro para cargar/leer el .txt y convertir cada línea en los objetos correspondientes de Java.
+
+Sobre el Main.java:
+
+Quiero que al ejecutarlo, cargue la información de los archivos planos de ejemplo y me imprima en consola de forma bien estructurada toda la información: la lista de humedales y qué especies hay dentro de cada uno.
